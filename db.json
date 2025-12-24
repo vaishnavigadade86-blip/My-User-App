@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Jhon ",
+      "city": "pune"
+    },
+    {
+      "id": "2",
+      "name": "Ervin Howell",
+      "city": "Wisokyburgh"
+    },
+    {
+      "id": "3",
+      "name": "Clementine Bauch",
+      "city": "McKenziehaven"
+    },
+    {
+      "id": "4",
+      "name": "Patricia Lebsack",
+      "city": "South Elvis"
+    },
+    {
+      "id": "d3cd",
+      "name": "Megha",
+      "city": "Pune"
+    },
+    {
+      "id": "fb9a",
+      "name": "Sumit",
+      "city": "Pune"
+    },
+    {
+      "id": "c0c4",
+      "name": "Rakshit",
+      "city": "Mumbai"
+    },
+    {
+      "id": "30ee",
+      "name": "Vaishnavi Gadade",
+      "city": "Ambajogai"
+    }
+  ]
+}
